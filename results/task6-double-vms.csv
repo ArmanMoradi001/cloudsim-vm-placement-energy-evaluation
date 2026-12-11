@@ -1,0 +1,4 @@
+Policy,Random Seed,Hosts,VMs Requested,VMs Allocated,Cloudlets Submitted,Active Hosts,Average CPU Utilization (%),CPU Std Dev (%),Average Memory Utilization (%),Memory Std Dev (%),Makespan (s),Average Response Time (s),Total Energy (J),Cloudlets Successful,Cloudlets Failed
+first,8604,10,40,40,100,5,23.1371,23.9644,12.6114,14.7139,137.8909,44.2698,74319.3945,100,0
+best,8604,10,40,40,100,5,20.5165,23.9012,11.0184,13.8476,137.8909,44.2698,74461.0376,100,0
+worst,8604,10,40,40,100,10,21.8268,7.3715,11.8149,2.8130,137.8909,44.2698,135275.9430,100,0
