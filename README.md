@@ -189,4 +189,4 @@ Repeated runs with the same seeds produce byte-identical CSV files.
 
 ## Author
 
-**Arman Moradi** — student number 1404019358604 (personalization suffix 8604).
+**Arman Moradi** 
