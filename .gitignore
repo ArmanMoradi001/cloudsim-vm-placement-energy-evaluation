@@ -1,0 +1,43 @@
+# Compiled output
+*.class
+classes/
+bin/
+target/
+out/
+build/
+
+# Prebuilt/binary dependencies (restore from the original CloudSim 3.0.3
+# distribution and Apache Commons Math 3.0 to run the documented commands)
+*.jar
+jars/
+
+# Generated API documentation
+docs/
+
+# Upstream PlanetLab workload traces (not used by the synthetic experiments)
+examples/workload/
+
+# IDE metadata
+.vscode/
+.idea/
+*.iml
+*.code-workspace
+.classpath
+.project
+.settings/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*~
+.DS_Store
+Thumbs.db
+
+# Keep the experiment artifacts explicitly tracked
+!results/
+!results/*.csv
+!charts/
+!charts/*.png
+!reports/
+!reports/*.docx
